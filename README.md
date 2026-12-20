@@ -3,7 +3,7 @@
 Public Python SDK for Maintune Plugin API v2. It requires Python 3.12 or later
 and has no runtime dependency on Maintune Core or third-party packages.
 
-This package is independently buildable under the MIT License. Install the
+This package is independently buildable under the MITNC-1.0 license. Install the
 public repository with
 `python -m pip install git+https://github.com/mcxianyujun/maintune-plugin-sdk.git`,
 or build a wheel with `python -m pip wheel --no-deps --wheel-dir dist .` and
